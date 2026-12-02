@@ -46,7 +46,7 @@ edition = "2024"
 rust-version = "1.92"
 
 [workspace.dependencies]
-tauri = { version = "2.13.0", path = "./crates/tauri", default-features = false }
+tauri = { version = "2.13.1", path = "./crates/tauri", default-features = false }
 tauri-runtime = { version = "~2.13.0", path = "./crates/tauri-runtime" }
 tauri-runtime-wry = { version = "~2.13.0", path = "./crates/tauri-runtime-wry", default-features = false }
 tauri-build = { version = "2.8.0", path = "./crates/tauri-build", default-features = false }

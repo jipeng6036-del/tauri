@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.13.1]
+
+### Bug Fixes
+
+- [`4bcbccecc`](https://www.github.com/tauri-apps/tauri/commit/4bcbccecce3d1fde7826e1147f73f07fd4f89726) ([#16680](https://www.github.com/tauri-apps/tauri/pull/16680) by [@chippers](https://www.github.com/tauri-apps/tauri/../../chippers)) Seal `IsMenuItem` for each runtime. A crate with its own runtime could implement `IsMenuItem<TheirRuntime>` for a built-in menu item such as `MenuItem<Wry>`, and that impl no longer compiles.
+- [`92443c8e7`](https://www.github.com/tauri-apps/tauri/commit/92443c8e75cc447823a421b3abcbe7bb1a8a442d) ([#15558](https://www.github.com/tauri-apps/tauri/pull/15558) by [@Legend-Master](https://www.github.com/tauri-apps/tauri/../../Legend-Master)) Fix `TrayIcon` cleanup crash when dropped off main thread by sending the inner tray icon to main thread to drop, and fixed unsoundness when cloned from multiple threads at the same time.
+
 ## [2.13.0]
 
 ### New Features

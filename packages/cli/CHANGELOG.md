@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.13.1]
+
+### Bug Fixes
+
+- [`e312c5299`](https://www.github.com/tauri-apps/tauri/commit/e312c5299fe5455ee99da8f319857d2636303615) ([#16688](https://www.github.com/tauri-apps/tauri/pull/16688) by [@cheezone](https://www.github.com/tauri-apps/tauri/../../cheezone)) Generate identical `icon.icns` files when running `tauri icon` repeatedly with the same source image.
+
+### Dependencies
+
+- Upgraded to `tauri-cli@2.13.1`
+
 ## [2.13.0]
 
 ### New Features
